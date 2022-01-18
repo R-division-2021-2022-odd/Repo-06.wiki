@@ -7,7 +7,7 @@
 |3|What should be the size of machine?| 2ft*2ft |C|
 |4|Should the machine be portable or fixed?|Fixed|C|
 |5|Should it be user friendly?|Yes|O|
-|6|Do it require any light indicator after dispensing the bit?|Yes|F|
+|6|Do it require any alert after dispensing the bit?|Yes|F|
 |7|Should it click photo of person before dispensing for security?|No|F|
 |8|What should be the weight of machine?|As it will be fixed ,lesser the better|O|
 |9|Should it have digital display?|Yes|F|
@@ -18,4 +18,4 @@
 |14|Do you need any time indicator in machine?|No|F|
 |15|What should be the authentication Process?|QR Code|F|
 
-### Need Statemen :- We need to build an automatic drill bit dispenser. Which could be helpful for the faculty present in thinkering lab. It should consist of light indicators. The cost of it should not exceed ₹5000. It should be user friendly and dispense the bit sizes of 3mm, 4mm, 5mm. The size of machine should be 2ft*2ft and the machine should be fixed at one place. It should alert the user after dispensing the drill bit, it should have a digital display and should have a battery backup. The machine should be light-weighted. Lock system of machine should consist of a manual key for the main opening and a manual On/Off switch. Neither time indicator nor any camera for clicking photo of user should be present. It should have an aesthetic look. The drill bits should only be dispensed after the authentication process is completed.
+### Need Statemen :- We need to build an automatic drill bit dispenser. Which could be helpful for the faculty present in thinkering lab. The cost of it should not exceed ₹5000. It should be user friendly and dispense the bit sizes of 3mm, 4mm, 5mm. The size of machine should be 2ft*2ft and the machine should be fixed at one place. It should alert the user after dispensing the drill bit, it should have a digital display and should have a battery backup. The machine should be light-weighted. Lock system of the machine should consist of a manual key for the main opening and a manual On/Off switch. Neither time indicator nor any camera for clicking photo of user should be present. It should have an aesthetic look. The drill bits should only be dispensed after the authentication process is completed.
