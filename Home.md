@@ -16,6 +16,6 @@
 |12|Do you need aesthetic look for machine?|Yes|O|
 |13|Should it be running all the time or when it is required?|It should have manual turn ON/OFF switch|O|
 |14|Do you need any time indicator in machine?|No|F|
-|15|What should be the authentication Process?|QR Code|F|
+|15|Should it be containing any authentication Process?|Yes|F|
 
 ### Need Statemen :- We need to build an automatic drill bit dispenser. Which could be helpful for the faculty present in thinkering lab. The cost of it should not exceed ₹5000. It should be user friendly and dispense the bit sizes of 3mm, 4mm, 5mm. The size of machine should be 2ft*2ft and the machine should be fixed at one place. It should alert the user after dispensing the drill bit, it should have a digital display and should have a battery backup. The machine should be light-weighted. Lock system of the machine should consist of a manual key for the main opening and a manual On/Off switch. Neither time indicator nor any camera for clicking photo of user should be present. It should have an aesthetic look. The drill bits should only be dispensed after the authentication process is completed.
