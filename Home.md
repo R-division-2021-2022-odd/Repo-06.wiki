@@ -27,4 +27,11 @@
 
 
 
-### Problem Definition :- Build an automatic drill bit dispenser, which could be helpful for the faculty present in thinkering lab. The cost of it should not exceed ₹5000. It should be user friendly and dispense the bit sizes of 3mm, 4mm, 5mm. The size of machine should be 2ft*2ft and the machine should be fixed at one place. It should have a digital display and battery backup. The machine should be light-weighted. Lock system of the machine should consist of a manual key for the main opening and a manual ON/OFF switch. The machine should have an aesthetic look and alert the user after dispensing the drill bit.
+### Problem Definition 1.1:-
+ Build an automatic drill bit dispenser, which could be helpful for the faculty present in thinkering lab. Which is **user friendly**,**light weight**and has **asthetic look**.
+
+### Problem Definition 1.2:-
+ Build an automatic drill bit dispenser, which could be helpful for the faculty present in thinkering lab. Which is **user friendly**,**light weight**and has **asthetic look**.It should cost around **4000-5000** and dispense bit size of **3mm,4mm,5mm**. Machine should be **fixed** and have size of **2ft * 2ft * 2ft**.
+
+### Problem Definition 1.3:-
+ Build an automatic drill bit dispenser, which could be helpful for the faculty present in thinkering lab. Which is **user friendly**,**light weight**and has **asthetic look**.It should cost around **4000-5000** and dispense bit size of **3mm,4mm,5mm**. Machine should be **fixed** and have size of **2ft * 2ft * 2ft**.It should have **digital display** and have **main locker system**.Machine should have **ON/OFF switch** and **alert after dispensing the bit**.
