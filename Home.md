@@ -1,4 +1,5 @@
-# Problem Definition:-
+# Problem Definition:- 
+**Thinkering lab is in need of automatic drill bit dispenser to support the staff in lab.**
 
 |Sl.No|QUESTIONS|ANSWERS|O/F/C |
 |-----|---------|-------|------|
@@ -14,6 +15,18 @@
 |10|Do you need aesthetic look for machine?|Yes|O|
 |11|Should it be running all the time or when it is required?|It should have manual turn ON/OFF switch|O|
 
+### Problem Definition 1.1:-
+ Build an automatic drill bit dispenser, which could be helpful for the faculty present in thinkering lab. Which is **user friendly**,**light weight**and has **asthetic look**.
+
+## Constriants Identified:-
+* Cost4000-5000
+* Bit size 3mm,4mm,5mm
+* Non portable
+* Machine size 2ft*2ft*2ft
+
+### Problem Definition 1.2:-
+ Build an automatic drill bit dispenser, which could be helpful for the faculty present in thinkering lab. Which is **user friendly**,**light weight**and has **asthetic look**.It should cost around **4000-5000** and dispense bit size of **3mm,4mm,5mm**. Machine should be **fixed** and have size of **2ft * 2ft * 2ft**.
+
 ## Function Identified In Machine:-
 *  Input data collection
 *  Sense bit
@@ -24,14 +37,6 @@
 *  Manual locker
 *  Collector shelf
 *  Alert after dispense
-
-
-
-### Problem Definition 1.1:-
- Build an automatic drill bit dispenser, which could be helpful for the faculty present in thinkering lab. Which is **user friendly**,**light weight**and has **asthetic look**.
-
-### Problem Definition 1.2:-
- Build an automatic drill bit dispenser, which could be helpful for the faculty present in thinkering lab. Which is **user friendly**,**light weight**and has **asthetic look**.It should cost around **4000-5000** and dispense bit size of **3mm,4mm,5mm**. Machine should be **fixed** and have size of **2ft * 2ft * 2ft**.
 
 ### Problem Definition 1.3:-
  Build an automatic drill bit dispenser, which could be helpful for the faculty present in thinkering lab. Which is **user friendly**,**light weight**and has **asthetic look**.It should cost around **4000-5000** and dispense bit size of **3mm,4mm,5mm**. Machine should be **fixed** and have size of **2ft * 2ft * 2ft**.It should have **digital display** and have **main locker system**.Machine should have **ON/OFF switch** and **alert after dispensing the bit**.
