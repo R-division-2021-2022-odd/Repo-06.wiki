@@ -46,32 +46,3 @@
 ### Problem Definition 1.3:-
  Build an automatic drill bit dispenser, which could be helpful for the faculty present in thinkering lab. Which is **user friendly**,**light weight**and has **asthetic look**.It should cost around **4000-5000** and dispense bit size of **3mm,4mm,5mm**. Machine should be **fixed** and have size of **2ft * 2ft * 2ft**.It should have **digital display** and have **main locker system**.Machine should have **ON/OFF switch** and **alert after dispensing the bit**.
 
-# Concept Generation:-
-
-## Establishing function:-
-1.Function from user perspective
-* Dispense bit
-* Manual locker 
-* Alert after dispense
-
-2.Function from designer perspective
-* Input data collection
-* Sense bit
-* Store bit
-* Alert for processing
-* Update availability
-* Collector shelf
-
-## Morphological Chart
-
-|Sl.No| Subfunctions |Means 1|Means 2|Means 3|Means 4|
-|-----|------------|-------|-------|-------|-------|
-|1|Input data collection| Voice| Button | Card |Remote|
-|2|Sense bit| Proximity sensor |IR sensor| Magnetic sensor | Flow sensor |
-|3|Store bit| Tray | Rectangular holder | Circular holder |
-|4|Dispense bit| Slide| Perforation in box| Robotic hand |
-|5|Alert for processing | Processing sound | Blinking Lights | Vibrations|  
-|6|Upadate avaliability | Numerical display |Voice| No. of led lights | Transparent sheet|
-|7|Manual locker | Lock and key | Pin code lock | Pattern lock system |Biometric |
-|8|Collector | Semi circular | Rectangular shape | Triangular | Hexagonal shape|
-|9| Alert after dispense | Beep Sound | LED lights | Vocal "THE END"| Notify of display |
