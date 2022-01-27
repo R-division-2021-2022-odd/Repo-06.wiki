@@ -1,0 +1,29 @@
+# Concept Generation:-
+
+## Establishing function:-
+1.Function from user perspective
+* Dispense bit
+* Manual locker 
+* Alert after dispense
+
+2.Function from designer perspective
+* Input data collection
+* Sense bit
+* Store bit
+* Alert for processing
+* Update availability
+* Collector shelf
+
+## Morphological Chart
+
+|Sl.No| Subfunctions |Means 1|Means 2|Means 3|Means 4|
+|-----|------------|-------|-------|-------|-------|
+|1|Input data collection| Voice| Button | Card |Remote|
+|2|Sense bit| Proximity sensor |IR sensor| Magnetic sensor | Flow sensor |
+|3|Store bit| Tray | Rectangular holder | Circular holder |
+|4|Dispense bit| Slide| Perforation in box| Robotic hand |
+|5|Alert for processing | Processing sound | Blinking Lights | Vibrations|  
+|6|Upadate avaliability | Numerical display |Voice| No. of led lights | Transparent sheet|
+|7|Manual locker | Lock and key | Pin code lock | Pattern lock system |Biometric |
+|8|Collector | Semi circular | Rectangular shape | Triangular | Hexagonal shape|
+|9| Alert after dispense | Beep Sound | LED lights | Vocal "THE END"| Notify of display |
