@@ -27,3 +27,5 @@
 |7|Manual locker | Lock and key | Pin code lock | Pattern lock system |Biometric |
 |8|Collector | Semi circular | Rectangular shape | Triangular | Hexagonal shape|
 |9| Alert after dispense | Beep Sound | LED lights | Vocal "THE END"| Notify of display |
+
+## Generated concepts
