@@ -33,4 +33,6 @@
 |Subfunctions| Concept 1| Concept 2| Concept 3 | Concept 4|
 |------------|----------|----------|-----------|----------|
 |Input| Remote| Card | Card | Button|
-|Sense bit| Magnetic sensor | Proximity sensor|
+|Sense bit| Magnetic sensor | Proximity sensor| Flow sensor| IR sensor|
+|Store bit| Tray | Rectangular box| Square box| Circular holder|
+|Dispense bit| Robotic hand | Perforation in box |
