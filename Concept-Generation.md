@@ -15,7 +15,7 @@
 * Collector shelf
 
 ## Morphological Chart
-
+ 
 |Sl.No| Subfunctions |Means 1|Means 2|Means 3|Means 4|
 |-----|------------|-------|-------|-------|-------|
 |1|Input data collection| Voice| Button | Card |Remote|
@@ -29,3 +29,8 @@
 |9| Alert after dispense | Beep Sound | LED lights | Vocal "THE END"| Notify of display |
 
 ## Generated concepts
+
+|Subfunctions| Concept 1| Concept 2| Concept 3 | Concept 4|
+|------------|----------|----------|-----------|----------|
+|Input| Remote| Card | Card | Button|
+|Sense bit| Magnetic sensor | Proximity sensor|
