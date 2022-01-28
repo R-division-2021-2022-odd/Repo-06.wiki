@@ -19,6 +19,7 @@
 * The machine should be **user friendly**
 * The machine should **weight less**
 * It should have **asthetic look**
+*It should have manual turn ON/OFF switch**
 
 ### Problem Definition 1.1:-
  Build an automatic drill bit dispenser, which could be helpful for the faculty present in thinkering lab. Which is **user friendly**,**light weight**and has **asthetic look**.
