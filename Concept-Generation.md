@@ -45,4 +45,4 @@
 |Alert after dispense| Led light| Led light| Music| Beep sound|
 | | Abdul| Sanket| Sharan|Shivaprasad|  
 
-![sanket's concept](https://ibb.co/ZhWT9jB)
+## Pugh Chart:-
