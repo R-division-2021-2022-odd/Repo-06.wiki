@@ -54,3 +54,10 @@
 |Score(+)||5|5|0|10|
 |Score(-)||9|1|0|1|
 |Total score||-4|4|0|9|
+
+Sanket's concept 
+
+<a href="https://ibb.co/ZhWT9jB"><img src="https://i.ibb.co/brzdt0s/Microsoft-Teams-image.jpg" alt="Microsoft-Teams-image" border="0"></a><br /><a target='_blank' href='https://imgbb.com/'>upload</a><br />) 
+
+Shivaprasad's concept
+
