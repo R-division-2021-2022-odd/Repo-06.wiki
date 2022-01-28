@@ -67,6 +67,6 @@ Sharan`s concept
 
 <a href="https://ibb.co/cYQXtpN"><img src="https://i.ibb.co/XYtkpdz/Whats-App-Image-2022-01-28-at-12-47-11-AM.jpg" alt="Whats-App-Image-2022-01-28-at-12-47-11-AM" border="0"></a>
 
-Abdul concept
+Abdul's concept
 
 <a href="https://ibb.co/zrdsjCZ"><img src="https://i.ibb.co/W6Cnq7f/Whats-App-Image-2022-01-28-at-12-50-49-AM.jpg" alt="Whats-App-Image-2022-01-28-at-12-50-49-AM" border="0"></a>
