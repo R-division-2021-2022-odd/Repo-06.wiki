@@ -64,8 +64,7 @@ Shivaprasad's concept
 <a href="https://ibb.co/6ZL21TY"><img src="https://i.ibb.co/cvVPCZJ/Whats-App-Image-2022-01-28-at-12-35-15-AM.jpg" alt="Whats-App-Image-2022-01-28-at-12-35-15-AM" border="0"></a>
  
 Sharan`s concept
-
-<a href="https://ibb.co/cYQXtpN"><img src="https://i.ibb.co/XYtkpdz/Whats-App-Image-2022-01-28-at-12-47-11-AM.jpg" alt="Whats-App-Image-2022-01-28-at-12-47-11-AM" border="0"></a>
+<a href="https://ibb.co/74HrhJy"><img src="https://i.ibb.co/Ry1Q8pH/Whats-App-Image-2022-01-28-at-2-38-21-PM.jpg" alt="Whats-App-Image-2022-01-28-at-2-38-21-PM" border="0"></a>
 
 Abdul's concept
 
