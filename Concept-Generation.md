@@ -3,7 +3,7 @@
 ## Establishing function:-
 1.Function from user perspective
 * Dispense bit
-* Manual locker 
+* locker 
 * Alert after dispense
 
 2.Function from designer perspective
