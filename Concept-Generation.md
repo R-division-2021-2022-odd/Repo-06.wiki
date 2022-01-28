@@ -30,9 +30,15 @@
 
 ## Generated concepts
 
-|Subfunctions| Concept 1| Concept 2| Concept 3 | Concept 4|
+|Sub functions | Concept 1| Concept 2| Concept 3 | Concept 4|
 |------------|----------|----------|-----------|----------|
 |Input| Remote| Card | Card | Button|
 |Sense bit| Magnetic sensor | Proximity sensor| Flow sensor| IR sensor|
 |Store bit| Tray | Rectangular box| Square box| Circular holder|
-|Dispense bit| Robotic hand | Perforation in box |
+|Dispense bit| Robotic hand | Perforation in box | Slide| Perforation in box|
+|Alert while processing| Blinking lights| Sound| Beep| Vibration|
+|Update avalibility | Blinking lights | No.of lights | Display | Numerical display|
+|Door lock |Lock and key| Lock and key| Lock and key| Pin code|
+|Collector shelf| Triangular| Semi circular | Square| Rectangular|
+|Alert after dispense| Led light| Led light| Music| Beep sound|
+| | Abdul| Sanket| Sharan|Shivaprasad|  
