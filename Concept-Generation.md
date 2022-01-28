@@ -15,6 +15,8 @@
 * Collector shelf
 
 ## Morphological Chart
+
+
  
 |Sl.No| Subfunctions |Means 1|Means 2|Means 3|Means 4|
 |-----|------------|-------|-------|-------|-------|
@@ -42,3 +44,5 @@
 |Collector shelf| Triangular| Semi circular | Square| Rectangular|
 |Alert after dispense| Led light| Led light| Music| Beep sound|
 | | Abdul| Sanket| Sharan|Shivaprasad|  
+
+![sanket's concept](https://ibb.co/ZhWT9jB)
