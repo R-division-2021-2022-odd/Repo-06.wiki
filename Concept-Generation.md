@@ -46,3 +46,11 @@
 | | Abdul| Sanket| Sharan|Shivaprasad|  
 
 ## Pugh Chart:-
+|Design Objectives| Weights| Design 1| Design 2| Design 3 | Design 4|
+|-----------------|--------|---------|---------|----------|---------|
+| User friendly| 8|-|0| Datum|0|
+| Weight of machine| 1|-|-|Datum|-|
+| Aesthetic looks|5|+|+|Datum|++|
+|Score(+)|5|5|0||10|
+|Score(-)|9|1|0||1|
+|Total score|-4|4|0||9|
