@@ -1,1 +1,0 @@
-![](<a href="https://ibb.co/bRXydcJ"><img src="https://i.ibb.co/zHZLfqJ/flow-chart-drill-bit.jpg" alt="flow-chart-drill-bit" border="0"></a>)
