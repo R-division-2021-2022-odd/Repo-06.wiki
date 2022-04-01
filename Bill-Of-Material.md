@@ -1,1 +1,1 @@
-![Bill Of Material](https://ibb.co/xHdLmFn)
+<a href="https://ibb.co/xHdLmFn"><img src="https://i.ibb.co/rsN0bdB/bill-of-material-jpg.jpg" alt="bill-of-material-jpg" border="0"></a>
